@@ -1,6 +1,7 @@
 node_modules/
 .wrangler/
 .tools/
+.playwright-mcp/
 site/*
 !site/.vitepress/
 !site/.vitepress/**
