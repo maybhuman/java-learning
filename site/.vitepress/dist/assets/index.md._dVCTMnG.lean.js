@@ -1,1 +1,0 @@
-import{_ as e,o as i,c as l,ag as t}from"./chunks/framework.DGzMGr_a.js";const u=JSON.parse('{"title":"Java 学习路线","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),o={name:"index.md"};function r(d,a,n,c,s,h){return i(),l("div",null,[...a[0]||(a[0]=[t("",8)])])}const m=e(o,[["render",r]]);export{u as __pageData,m as default};
